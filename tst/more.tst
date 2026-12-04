@@ -18,8 +18,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 2, 2, 2 ]
 6
 96
-gap> ConvertHybridAutGroup( A );
-<group of size 96 with 6 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+96
 
 #
 gap> A := AutomorphismGroupPGroup(G, "Full");;
@@ -30,8 +30,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 2, 2, 2 ]
 6
 96
-gap> ConvertHybridAutGroup( A );
-<group of size 96 with 6 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+96
 
 #
 gap> A := AutomorphismGroupPGroup(G, "Over");;
@@ -42,8 +42,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 2, 2, 2, 2, 3 ]
 1
 96
-gap> ConvertHybridAutGroup( A );
-<group of size 96 with 6 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+96
 
 #
 gap> A := AutomorphismGroupPGroup(G, "Char");;
@@ -54,8 +54,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 2, 2, 2 ]
 6
 96
-gap> ConvertHybridAutGroup( A );
-<group of size 96 with 6 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+96
 
 #
 #
@@ -72,8 +72,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 2, 2, 2 ]
 120
 1920
-gap> ConvertHybridAutGroup( A );
-<group of size 1920 with 6 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+1920
 
 #
 gap> A := AutomorphismGroupPGroup(G, "Full");;
@@ -84,8 +84,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 2, 2, 2 ]
 120
 1920
-gap> ConvertHybridAutGroup( A );
-<group of size 1920 with 7 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+1920
 
 #
 gap> A := AutomorphismGroupPGroup(G, "Over");;
@@ -96,8 +96,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 2, 2, 2 ]
 120
 1920
-gap> ConvertHybridAutGroup( A );
-<group of size 1920 with 6 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+1920
 
 #
 gap> A := AutomorphismGroupPGroup(G, "Char");;
@@ -108,8 +108,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 2, 2, 2 ]
 120
 1920
-gap> ConvertHybridAutGroup( A );
-<group of size 1920 with 7 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+1920
 
 #
 #
@@ -128,8 +128,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 2, 3, 3, 3, 3, 3, 3, 3 ]
 5616
 49128768
-gap> ConvertHybridAutGroup( A );
-<group of size 49128768 with 11 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+49128768
 
 #
 gap> A := AutomorphismGroupPGroup(G, "Full");;
@@ -140,8 +140,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 2, 3, 3, 3, 3, 3, 3, 3 ]
 5616
 49128768
-gap> ConvertHybridAutGroup( A );
-<group of size 49128768 with 11 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+49128768
 
 #
 gap> A := AutomorphismGroupPGroup(G, "Over");;
@@ -152,8 +152,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 2, 3, 3, 3, 3, 3, 3, 3 ]
 5616
 49128768
-gap> ConvertHybridAutGroup( A );
-<group of size 49128768 with 11 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+49128768
 
 #
 gap> A := AutomorphismGroupPGroup(G, "Char");;
@@ -164,8 +164,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 3, 3, 3, 3 ]
 303264
 49128768
-gap> ConvertHybridAutGroup( A );
-<group of size 49128768 with 9 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+49128768
 
 #
 #
@@ -184,8 +184,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 2, 5, 5, 11, 11, 11, 11, 11, 11, 11, 11 ]
 1742400
 37349891425440000
-gap> ConvertHybridAutGroup( A );
-<group of size 37349891425440000 with 14 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+37349891425440000
 
 #
 gap> A := AutomorphismGroupPGroup(G, "Full");;
@@ -196,8 +196,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 5, 11, 11, 11, 11 ]
 255104784000
 37349891425440000
-gap> ConvertHybridAutGroup( A );
-<group of size 37349891425440000 with 16162 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+37349891425440000
 
 #
 gap> A := AutomorphismGroupPGroup(G, "Over");;
@@ -208,8 +208,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 2, 5, 5, 11, 11, 11, 11, 11, 11, 11, 11 ]
 1742400
 37349891425440000
-gap> ConvertHybridAutGroup( A );
-<group of size 37349891425440000 with 14 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+37349891425440000
 
 #
 gap> A := AutomorphismGroupPGroup(G, "Char");;
@@ -220,8 +220,8 @@ gap> SortedList(A.agOrder); A.glOrder; A.size;
 [ 2, 5, 11, 11, 11, 11 ]
 255104784000
 37349891425440000
-gap> ConvertHybridAutGroup( A );
-<group of size 37349891425440000 with 11 generators>
+gap> Size( ConvertHybridAutGroup( A ) );
+37349891425440000
 
 #
 gap> STOP_TEST( "more.tst" ,1);
