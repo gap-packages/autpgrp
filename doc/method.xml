@@ -27,7 +27,7 @@ in the &GAP; Reference Manual).
 <ManSection>
 <InfoClass Name="InfoAutGrp"/>
     <Description>
-        This is a &GAP; <Ref InfoClass="InfoClass" BookName="ref"/>. By
+        This is a &GAP; info class, see <Ref Sect="Info Functions" BookName="ref"/>. By
         assigning an <C>level</C> in the range 1 to 4 via
         <Log>SetInfoLevel(InfoAutGrp, level);</Log>
 varying levels of information on the progress of
