@@ -1,5 +1,10 @@
 # CHANGES to the 'autpgrp' GAP package
 
+## 1.13.1 (2026-12-07)
+
+ - require GAP 4.12.0 or newer
+ - minor janitorial changes
+
 ## 1.13.0 (2026-09-22)
 
  - much faster automorphism groups for p-groups whose automorphism group
