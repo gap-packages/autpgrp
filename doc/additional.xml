@@ -20,7 +20,7 @@ Frattini subgroup of order <C>2^<A>k</A></C>.
 <ManSection>
             <Oper Name="NumberOfPClass2PGroups" Arg="n, p" Label="for 2 arguments"/>
             <Description>
-This function returns a list of of numbers of <A>n</A>-generator <A>p</A>-groups of <A>p</A>-class 2
+This function returns a list of numbers of <A>n</A>-generator <A>p</A>-groups of <A>p</A>-class 2
 with Frattini subgroup of order <C>2^k</C> for <C>k</C> in <M>1, \ldots, n(n+1)/2</M>.
             </Description>
 </ManSection>
@@ -37,7 +37,7 @@ This function determines the number of <A>n</A>-generator Lie algebras of class 
 <ManSection>
             <Oper Name="NumberOfClass2LieAlgbras" Arg="n, p" Label="for 2 arguments"/>
             <Description>
-This function returns a list of of numbers of <A>n</A>-generator Lie algebras
+This function returns a list of numbers of <A>n</A>-generator Lie algebras
 of class 2 over <M>GF(p)</M> with derived Lie subalgebra of
 dimension <M>k</M> for <M>k</M> in <M>1, \ldots, n(n-1)/2</M>.
             </Description>
