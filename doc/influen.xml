@@ -23,7 +23,7 @@ invokes the interactive version of the algorithm
 <P/>
 In the next section we give a brief outline of the algorithm which is
 necessary to understand the possible choices. Then we introduce the
-choices the later sections of this chapter.
+choices in the later sections of this chapter.
 
 <Section Label="Outline of the algorithm">
 <Heading>Outline of the algorithm</Heading>
@@ -137,7 +137,7 @@ groups where we initialise the algorithm with the full group <M>GL(d,p)</M>.
 <Heading>Stabilisers in matrix groups</Heading>
 
 Consider the <M>i</M>th inductive step of the algorithm. Here <M>A \leq
-Aut(G_i)</M> acts as matrix group on the elementary abelian <M>p</M>-group
+Aut(G_i)</M> acts as a matrix group on the elementary abelian <M>p</M>-group
 <M>M</M> and we want to determine the stabiliser of a subgroup <M>U \leq M</M>.
 <P/>
 
@@ -311,7 +311,7 @@ Two points are worthy of comment. First, the interactive version of the
 algorithm permits the user to make a suitable choice in each step of
 the algorithm instead of making one choice at the beginning. Secondly,
 the output of the <C>Info</C> function shows the ranks of the
-<M>p</M>-multiplicator and allowable subgroup, and thus allow the user
+<M>p</M>-multiplicator and allowable subgroup, and thus allows the user
 to observe the scale of difficulty of the computation.
 </Section>
 </Chapter>
